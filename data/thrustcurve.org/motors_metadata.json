@@ -27743,6 +27743,30 @@
       "propInfo": "composite",
       "sparky": false,
       "updatedOn": "2026-09-13"
+    },
+    "6b1603081d3a06000243da50": {
+      "motorId": "6b1603081d3a06000243da50",
+      "manufacturer": "AeroTech",
+      "manufacturerAbbrev": "AeroTech",
+      "designation": "N1100W-PS",
+      "commonName": "N1100",
+      "impulseClass": "N",
+      "diameter": 98,
+      "length": 1103,
+      "type": "SU",
+      "avgThrustN": 1001.44,
+      "maxThrustN": 2066.07,
+      "totImpulseNs": 14418.19,
+      "burnTimeS": 14.4,
+      "dataFiles": 0,
+      "infoUrl": null,
+      "totalWeightG": 12292.3,
+      "propWeightG": 7295,
+      "delays": "P",
+      "caseInfo": null,
+      "propInfo": "White Lightning",
+      "sparky": false,
+      "updatedOn": "2026-12-07"
     }
   }
 }
