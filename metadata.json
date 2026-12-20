@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "database_version": 20261220071145,
+  "generated_at": "2026-12-20T07:11:45.408294",
+  "motor_count": 1528,
+  "curve_count": 1942,
+  "sha256": "bc3b6d9b18f73efe148dad9e2e4dd9694b7edf7a87e20ccec3b9f33fe9cbcfc5",
+  "sha256_gz": "bc3b6d9b18f73efe148dad9e2e4dd9694b7edf7a87e20ccec3b9f33fe9cbcfc5",
+  "last_checked": "2026-12-20T07:11:45.408294",
+  "download_url": "https://openrocket.github.io/motor-database/motors.db.gz",
+  "sig": "yZ5sG1KbgN7unSEIM+PBkW/fO8124oaIGqpmsPEVcZuF1W1zICkK62mPKvnKCeuZSdr/VY42oFnu7G2XtVkyDw=="
+}
