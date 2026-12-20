@@ -15590,5 +15590,21 @@
     "license": "PD",
     "infoUrl": "/simfiles/6aa6d2a7593d99000250d4f8/",
     "dataUrl": "/simfiles/6aa6d2a7593d99000250d4f8/download/data.eng"
+  },
+  "6ab53d3884e29c0002a58672": {
+    "motorId": "5f4294d2000231000000006c",
+    "format": "RASP",
+    "source": "user",
+    "license": "PD",
+    "infoUrl": "/simfiles/6ab53d3884e29c0002a58672/",
+    "dataUrl": "/simfiles/6ab53d3884e29c0002a58672/download/data.eng"
+  },
+  "6ab5572c84e29c0002a65be8": {
+    "motorId": "5f4294d2000231000000010e",
+    "format": "RockSim",
+    "source": "user",
+    "license": "PD",
+    "infoUrl": "/simfiles/6ab5572c84e29c0002a65be8/",
+    "dataUrl": "/simfiles/6ab5572c84e29c0002a65be8/download/data.rse"
   }
 }

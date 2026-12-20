@@ -1,8 +1,8 @@
 {
-  "source_hash": "ad582a26ebbc2c9830675cd14cf16188c30dd5d246f3be77b481bebf236003f1",
-  "database_version": 20261213150511,
-  "generated_at": "2026-12-13T15:05:11.584557",
+  "source_hash": "4b6d180c56e92507334e46d66b90287d3c406afb9d0878b6cb18d2d1683c836c",
+  "database_version": 20261220071145,
+  "generated_at": "2026-12-20T07:11:45.408294",
   "motor_count": 1528,
   "curve_count": 1942,
-  "sha256": "4c6c69bcd22c5ab68dd910425c726c51daa56803688a4fe16d75da551a648c4e"
+  "sha256": "bc3b6d9b18f73efe148dad9e2e4dd9694b7edf7a87e20ccec3b9f33fe9cbcfc5"
 }
