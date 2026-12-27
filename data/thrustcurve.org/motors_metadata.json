@@ -22,7 +22,7 @@
       "caseInfo": "RMS-18/20",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000040d": {
       "motorId": "5f4294d2000231000000040d",
@@ -46,7 +46,7 @@
       "caseInfo": "RMS-18/20",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2022-03-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000024": {
       "motorId": "5f4294d20002310000000024",
@@ -70,7 +70,7 @@
       "caseInfo": "RMS-18/20",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2022-03-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000001c": {
       "motorId": "5f4294d2000231000000001c",
@@ -94,7 +94,7 @@
       "caseInfo": "RMS-R/C-24/20-40",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000002e3": {
       "motorId": "5f4294d200023100000002e3",
@@ -134,7 +134,7 @@
       "maxThrustN": 20,
       "totImpulseNs": 18.76,
       "burnTimeS": 1.88,
-      "dataFiles": 3,
+      "dataFiles": 4,
       "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D9.pdf",
       "totalWeightG": 47.4,
       "propWeightG": 10.1,
@@ -142,7 +142,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000022": {
       "motorId": "5f4294d20002310000000022",
@@ -166,7 +166,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000021": {
       "motorId": "5f4294d20002310000000021",
@@ -190,7 +190,7 @@
       "caseInfo": "RMS-18/20",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-03-20"
+      "updatedOn": "2026-12-25"
     },
     "60159ce4b94d0e00040a8402": {
       "motorId": "60159ce4b94d0e00040a8402",
@@ -286,7 +286,7 @@
       "caseInfo": "RMS-R/C-24/20-40",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001f9": {
       "motorId": "5f4294d200023100000001f9",
@@ -310,7 +310,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000034": {
       "motorId": "5f4294d20002310000000034",
@@ -358,7 +358,7 @@
       "caseInfo": "RMS-R/C-24/20-40",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000002d": {
       "motorId": "5f4294d2000231000000002d",
@@ -430,7 +430,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "63628c12a244550004a0cf01": {
       "motorId": "63628c12a244550004a0cf01",
@@ -478,7 +478,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000026": {
       "motorId": "5f4294d20002310000000026",
@@ -502,7 +502,7 @@
       "caseInfo": "RMS-R/C-24/20-40",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000030": {
       "motorId": "5f4294d20002310000000030",
@@ -526,7 +526,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000033": {
       "motorId": "5f4294d20002310000000033",
@@ -550,7 +550,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000025": {
       "motorId": "5f4294d20002310000000025",
@@ -646,7 +646,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003b0": {
       "motorId": "5f4294d200023100000003b0",
@@ -694,7 +694,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-10-12"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000460": {
       "motorId": "5f4294d20002310000000460",
@@ -790,7 +790,7 @@
       "caseInfo": "RMS-24/40",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000045": {
       "motorId": "5f4294d20002310000000045",
@@ -810,11 +810,11 @@
       "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F37.pdf",
       "totalWeightG": 109.3,
       "propWeightG": 28.2,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/60",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000004d": {
       "motorId": "5f4294d2000231000000004d",
@@ -834,11 +834,11 @@
       "infoUrl": null,
       "totalWeightG": 109,
       "propWeightG": 30.5,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/60",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000039": {
       "motorId": "5f4294d20002310000000039",
@@ -958,7 +958,7 @@
       "caseInfo": "RMS-24/60",
       "propInfo": "New Blue Thunder",
       "sparky": false,
-      "updatedOn": "2022-07-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000251": {
       "motorId": "5f4294d20002310000000251",
@@ -1006,7 +1006,7 @@
       "caseInfo": "RMS-24/60",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000045a": {
       "motorId": "5f4294d2000231000000045a",
@@ -1054,7 +1054,7 @@
       "caseInfo": "RMS-R/C-32/60-100",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000041": {
       "motorId": "5f4294d20002310000000041",
@@ -1102,7 +1102,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f5e57811e865c0004c955d8": {
       "motorId": "5f5e57811e865c0004c955d8",
@@ -1150,7 +1150,7 @@
       "caseInfo": "RMS-R/C-32/60-100",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000004b": {
       "motorId": "5f4294d2000231000000004b",
@@ -1174,7 +1174,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000004e": {
       "motorId": "5f4294d2000231000000004e",
@@ -1222,7 +1222,7 @@
       "caseInfo": "RMS-R/C-32/60-100",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000035": {
       "motorId": "5f4294d20002310000000035",
@@ -1342,7 +1342,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "6919efdd2d19df0002c39e51": {
       "motorId": "6919efdd2d19df0002c39e51",
@@ -1410,11 +1410,11 @@
       "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G54.pdf",
       "totalWeightG": 136.5,
       "propWeightG": 46,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/100",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000006d": {
       "motorId": "5f4294d2000231000000006d",
@@ -1434,11 +1434,11 @@
       "infoUrl": null,
       "totalWeightG": 136,
       "propWeightG": 43.9,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/100",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000400": {
       "motorId": "5f4294d20002310000000400",
@@ -1534,7 +1534,7 @@
       "caseInfo": "RMS-R/C-32/60-100",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000057": {
       "motorId": "5f4294d20002310000000057",
@@ -1606,7 +1606,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000059": {
       "motorId": "5f4294d20002310000000059",
@@ -1654,7 +1654,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": null,
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000054": {
       "motorId": "5f4294d20002310000000054",
@@ -1722,11 +1722,11 @@
       "infoUrl": null,
       "totalWeightG": 165,
       "propWeightG": 58,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/120",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000467": {
       "motorId": "5f4294d20002310000000467",
@@ -1750,7 +1750,7 @@
       "caseInfo": null,
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-05-21"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001d0": {
       "motorId": "5f4294d200023100000001d0",
@@ -1774,7 +1774,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000245": {
       "motorId": "5f4294d20002310000000245",
@@ -1818,11 +1818,11 @@
       "infoUrl": null,
       "totalWeightG": 157,
       "propWeightG": 62,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001cb": {
       "motorId": "5f4294d200023100000001cb",
@@ -1846,7 +1846,7 @@
       "caseInfo": "RMS-38/120",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000230": {
       "motorId": "5f4294d20002310000000230",
@@ -1890,11 +1890,11 @@
       "infoUrl": null,
       "totalWeightG": 201,
       "propWeightG": 60,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/120",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000005e": {
       "motorId": "5f4294d2000231000000005e",
@@ -1914,11 +1914,11 @@
       "infoUrl": null,
       "totalWeightG": 194,
       "propWeightG": 62.3,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000046e": {
       "motorId": "5f4294d2000231000000046e",
@@ -1942,7 +1942,7 @@
       "caseInfo": null,
       "propInfo": "Metalstorm",
       "sparky": true,
-      "updatedOn": "2020-09-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000052": {
       "motorId": "5f4294d20002310000000052",
@@ -1966,7 +1966,7 @@
       "caseInfo": "RMS-29/120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000214": {
       "motorId": "5f4294d20002310000000214",
@@ -1990,7 +1990,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000060": {
       "motorId": "5f4294d20002310000000060",
@@ -2014,7 +2014,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000005b": {
       "motorId": "5f4294d2000231000000005b",
@@ -2086,7 +2086,7 @@
       "caseInfo": null,
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "6919f1512d19df0002c39fbb": {
       "motorId": "6919f1512d19df0002c39fbb",
@@ -2134,7 +2134,7 @@
       "caseInfo": null,
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2021-01-30"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000064": {
       "motorId": "5f4294d20002310000000064",
@@ -2158,7 +2158,7 @@
       "caseInfo": "RMS-29/180",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000068": {
       "motorId": "5f4294d20002310000000068",
@@ -2182,7 +2182,7 @@
       "caseInfo": null,
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2026-12-14"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001d5": {
       "motorId": "5f4294d200023100000001d5",
@@ -2206,7 +2206,7 @@
       "caseInfo": "RMS-38/120",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000463": {
       "motorId": "5f4294d20002310000000463",
@@ -2254,7 +2254,7 @@
       "caseInfo": null,
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2021-01-30"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003b1": {
       "motorId": "5f4294d200023100000003b1",
@@ -2278,7 +2278,7 @@
       "caseInfo": "RMS-29/40-120",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000076": {
       "motorId": "5f4294d20002310000000076",
@@ -2322,11 +2322,11 @@
       "infoUrl": null,
       "totalWeightG": 201.6,
       "propWeightG": 90,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/180",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000090": {
       "motorId": "5f4294d20002310000000090",
@@ -2346,11 +2346,11 @@
       "infoUrl": null,
       "totalWeightG": 196,
       "propWeightG": 83.4,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/180",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003fa": {
       "motorId": "5f4294d200023100000003fa",
@@ -2374,7 +2374,7 @@
       "caseInfo": null,
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000083": {
       "motorId": "5f4294d20002310000000083",
@@ -2394,11 +2394,11 @@
       "infoUrl": null,
       "totalWeightG": 206,
       "propWeightG": 94.2,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/180",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000007c": {
       "motorId": "5f4294d2000231000000007c",
@@ -2422,7 +2422,7 @@
       "caseInfo": "RMS-29/240",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000007a": {
       "motorId": "5f4294d2000231000000007a",
@@ -2438,7 +2438,7 @@
       "maxThrustN": 97.1,
       "totImpulseNs": 185.6,
       "burnTimeS": 2.55,
-      "dataFiles": 3,
+      "dataFiles": 2,
       "infoUrl": null,
       "totalWeightG": 309.12,
       "propWeightG": 142.7,
@@ -2446,7 +2446,7 @@
       "caseInfo": "RMS-38/240",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000455": {
       "motorId": "5f4294d20002310000000455",
@@ -2470,7 +2470,7 @@
       "caseInfo": "DMS",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2026-02-24"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000087": {
       "motorId": "5f4294d20002310000000087",
@@ -2490,11 +2490,11 @@
       "infoUrl": null,
       "totalWeightG": 309.12,
       "propWeightG": 122,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/240",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000442": {
       "motorId": "5f4294d20002310000000442",
@@ -2542,7 +2542,7 @@
       "caseInfo": null,
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2020-09-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000079": {
       "motorId": "5f4294d20002310000000079",
@@ -2586,11 +2586,11 @@
       "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H210.pdf",
       "totalWeightG": 246.4,
       "propWeightG": 106.39999999999999,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/240",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000008b": {
       "motorId": "5f4294d2000231000000008b",
@@ -2606,15 +2606,15 @@
       "maxThrustN": 228.5,
       "totImpulseNs": 217.7,
       "burnTimeS": 1.3,
-      "dataFiles": 2,
+      "dataFiles": 1,
       "infoUrl": null,
       "totalWeightG": 252,
       "propWeightG": 123.9,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/240",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000405": {
       "motorId": "5f4294d20002310000000405",
@@ -2638,7 +2638,7 @@
       "caseInfo": null,
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000008e": {
       "motorId": "5f4294d2000231000000008e",
@@ -2654,7 +2654,7 @@
       "maxThrustN": 275.5,
       "totImpulseNs": 220,
       "burnTimeS": 1,
-      "dataFiles": 2,
+      "dataFiles": 3,
       "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H220.pdf",
       "totalWeightG": 250,
       "propWeightG": 106.39999999999999,
@@ -2662,7 +2662,7 @@
       "caseInfo": "RMS-29/240",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000009b": {
       "motorId": "5f4294d2000231000000009b",
@@ -2686,7 +2686,7 @@
       "caseInfo": "RMS-38/240",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000080": {
       "motorId": "5f4294d20002310000000080",
@@ -2706,11 +2706,11 @@
       "infoUrl": null,
       "totalWeightG": 275,
       "propWeightG": 128.7,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/240",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003f1": {
       "motorId": "5f4294d200023100000003f1",
@@ -2734,7 +2734,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000440": {
       "motorId": "5f4294d20002310000000440",
@@ -2758,7 +2758,7 @@
       "caseInfo": "DMS",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e3": {
       "motorId": "5f4294d200023100000001e3",
@@ -2778,11 +2778,11 @@
       "infoUrl": null,
       "totalWeightG": 256,
       "propWeightG": 116.3,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/240",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000091": {
       "motorId": "5f4294d20002310000000091",
@@ -2802,11 +2802,11 @@
       "infoUrl": null,
       "totalWeightG": 264,
       "propWeightG": 114.7,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/240",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000468": {
       "motorId": "5f4294d20002310000000468",
@@ -2830,7 +2830,7 @@
       "caseInfo": null,
       "propInfo": "Super White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000044e": {
       "motorId": "5f4294d2000231000000044e",
@@ -2854,7 +2854,7 @@
       "caseInfo": null,
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003f3": {
       "motorId": "5f4294d200023100000003f3",
@@ -2878,7 +2878,7 @@
       "caseInfo": null,
       "propInfo": "New Blue Thunder",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "6457b5ce8cd35f00024615fc": {
       "motorId": "6457b5ce8cd35f00024615fc",
@@ -2902,7 +2902,7 @@
       "caseInfo": null,
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2023-05-07"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000007e": {
       "motorId": "5f4294d2000231000000007e",
@@ -2926,7 +2926,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003c5": {
       "motorId": "5f4294d200023100000003c5",
@@ -2950,7 +2950,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000073": {
       "motorId": "5f4294d20002310000000073",
@@ -3022,7 +3022,7 @@
       "caseInfo": "38 DMS",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000387": {
       "motorId": "5f4294d20002310000000387",
@@ -3046,7 +3046,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "Metalstorm",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000009c": {
       "motorId": "5f4294d2000231000000009c",
@@ -3070,7 +3070,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000093": {
       "motorId": "5f4294d20002310000000093",
@@ -3090,11 +3090,11 @@
       "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H268.pdf",
       "totalWeightG": 358.4,
       "propWeightG": 166,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/360",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2022-07-20"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000456": {
       "motorId": "5f4294d20002310000000456",
@@ -3142,7 +3142,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-03-11"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000b5": {
       "motorId": "5f4294d200023100000000b5",
@@ -3162,11 +3162,11 @@
       "infoUrl": null,
       "totalWeightG": 357.504,
       "propWeightG": 187.3,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-29/360",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000443": {
       "motorId": "5f4294d20002310000000443",
@@ -3214,7 +3214,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000bb": {
       "motorId": "5f4294d200023100000000bb",
@@ -3234,11 +3234,11 @@
       "infoUrl": "https://nar.org/SandT/pdf/Aerotech/I218.pdf",
       "totalWeightG": 371.8,
       "propWeightG": 172.7,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/360",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2026-08-29"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000046f": {
       "motorId": "5f4294d2000231000000046f",
@@ -3262,7 +3262,7 @@
       "caseInfo": null,
       "propInfo": "Super White Lightning",
       "sparky": false,
-      "updatedOn": "2025-11-21"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003f5": {
       "motorId": "5f4294d200023100000003f5",
@@ -3286,7 +3286,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000d3": {
       "motorId": "5f4294d200023100000000d3",
@@ -3310,7 +3310,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000406": {
       "motorId": "5f4294d20002310000000406",
@@ -3334,7 +3334,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e4": {
       "motorId": "5f4294d200023100000001e4",
@@ -3354,11 +3354,11 @@
       "infoUrl": null,
       "totalWeightG": 365,
       "propWeightG": 181.3,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/360",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001eb": {
       "motorId": "5f4294d200023100000001eb",
@@ -3382,7 +3382,7 @@
       "caseInfo": "RMS-54/426",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001c8": {
       "motorId": "5f4294d200023100000001c8",
@@ -3402,11 +3402,11 @@
       "infoUrl": null,
       "totalWeightG": 486,
       "propWeightG": 264,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/480",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "616e6152763045000425980a": {
       "motorId": "616e6152763045000425980a",
@@ -3430,7 +3430,7 @@
       "caseInfo": null,
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2021-10-19"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000ad": {
       "motorId": "5f4294d200023100000000ad",
@@ -3454,7 +3454,7 @@
       "caseInfo": "RMS-38/480",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000002cf": {
       "motorId": "5f4294d200023100000002cf",
@@ -3478,7 +3478,7 @@
       "caseInfo": "RMS-38/360",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2022-07-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e9": {
       "motorId": "5f4294d200023100000001e9",
@@ -3498,11 +3498,11 @@
       "infoUrl": null,
       "totalWeightG": 527,
       "propWeightG": 208,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-54/426",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001ea": {
       "motorId": "5f4294d200023100000001ea",
@@ -3526,7 +3526,7 @@
       "caseInfo": "RMS-54/426",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e8": {
       "motorId": "5f4294d200023100000001e8",
@@ -3546,11 +3546,11 @@
       "infoUrl": null,
       "totalWeightG": 514,
       "propWeightG": 196,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-54/426",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e7": {
       "motorId": "5f4294d200023100000001e7",
@@ -3574,7 +3574,7 @@
       "caseInfo": "RMS-54/426",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000038f": {
       "motorId": "5f4294d2000231000000038f",
@@ -3594,11 +3594,11 @@
       "infoUrl": null,
       "totalWeightG": 528,
       "propWeightG": 227,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-54/426",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000c7": {
       "motorId": "5f4294d200023100000000c7",
@@ -3618,11 +3618,11 @@
       "infoUrl": "https://nar.org/SandT/pdf/Aerotech/I285R.pdf",
       "totalWeightG": 492.8,
       "propWeightG": 230.2,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/480",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2022-07-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001c5": {
       "motorId": "5f4294d200023100000001c5",
@@ -3646,7 +3646,7 @@
       "caseInfo": "RMS-38/480",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000b4": {
       "motorId": "5f4294d200023100000000b4",
@@ -3670,7 +3670,7 @@
       "caseInfo": "RMS-38/600",
       "propInfo": "Blackjack",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000cb": {
       "motorId": "5f4294d200023100000000cb",
@@ -3690,11 +3690,11 @@
       "infoUrl": "http://nar.org/SandT/pdf/Aerotech/I300.pdf",
       "totalWeightG": 441,
       "propWeightG": 221.6,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/480",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000b9": {
       "motorId": "5f4294d200023100000000b9",
@@ -3718,7 +3718,7 @@
       "caseInfo": "RMS-38/480",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001c9": {
       "motorId": "5f4294d200023100000001c9",
@@ -3738,11 +3738,11 @@
       "infoUrl": null,
       "totalWeightG": 581,
       "propWeightG": 330,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/600",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000002d0": {
       "motorId": "5f4294d200023100000002d0",
@@ -3766,7 +3766,7 @@
       "caseInfo": "RMS-38/480",
       "propInfo": "White Lightning/Warp 9",
       "sparky": false,
-      "updatedOn": "2022-07-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003c6": {
       "motorId": "5f4294d200023100000003c6",
@@ -3790,7 +3790,7 @@
       "caseInfo": "RMS-38/720",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000d5": {
       "motorId": "5f4294d200023100000000d5",
@@ -3810,11 +3810,11 @@
       "infoUrl": null,
       "totalWeightG": 555.5,
       "propWeightG": 300,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/600",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2021-09-28"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003f6": {
       "motorId": "5f4294d200023100000003f6",
@@ -3838,7 +3838,7 @@
       "caseInfo": null,
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000da": {
       "motorId": "5f4294d200023100000000da",
@@ -3858,11 +3858,11 @@
       "infoUrl": null,
       "totalWeightG": 518,
       "propWeightG": 269.9,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/600",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001c7": {
       "motorId": "5f4294d200023100000001c7",
@@ -3882,11 +3882,11 @@
       "infoUrl": null,
       "totalWeightG": 678,
       "propWeightG": 396,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/720",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001fa": {
       "motorId": "5f4294d200023100000001fa",
@@ -3906,11 +3906,11 @@
       "infoUrl": null,
       "totalWeightG": 602,
       "propWeightG": 324,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/720",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000c5": {
       "motorId": "5f4294d200023100000000c5",
@@ -3930,11 +3930,11 @@
       "infoUrl": null,
       "totalWeightG": 555.52,
       "propWeightG": 315.9,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/600",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000a7": {
       "motorId": "5f4294d200023100000000a7",
@@ -3982,7 +3982,7 @@
       "caseInfo": null,
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000009d": {
       "motorId": "5f4294d2000231000000009d",
@@ -4054,7 +4054,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-08-31"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000388": {
       "motorId": "5f4294d20002310000000388",
@@ -4078,7 +4078,7 @@
       "caseInfo": "RMS-38/720",
       "propInfo": "Metalstorm",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000011c": {
       "motorId": "5f4294d2000231000000011c",
@@ -4098,11 +4098,11 @@
       "infoUrl": null,
       "totalWeightG": 649.6,
       "propWeightG": 345,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/720",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000459": {
       "motorId": "5f4294d20002310000000459",
@@ -4126,7 +4126,7 @@
       "caseInfo": "RMS-38/1080",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2024-06-12"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000408": {
       "motorId": "5f4294d20002310000000408",
@@ -4150,7 +4150,7 @@
       "caseInfo": null,
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000010e": {
       "motorId": "5f4294d2000231000000010e",
@@ -4198,7 +4198,7 @@
       "caseInfo": "RMS-38/720",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003f7": {
       "motorId": "5f4294d200023100000003f7",
@@ -4222,7 +4222,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000043f": {
       "motorId": "5f4294d2000231000000043f",
@@ -4246,7 +4246,7 @@
       "caseInfo": "DMS",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000df": {
       "motorId": "5f4294d200023100000000df",
@@ -4270,7 +4270,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e5": {
       "motorId": "5f4294d200023100000001e5",
@@ -4290,11 +4290,11 @@
       "infoUrl": null,
       "totalWeightG": 654,
       "propWeightG": 362.6,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/720",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001ec": {
       "motorId": "5f4294d200023100000001ec",
@@ -4318,7 +4318,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "6919f2962d19df0002c3a09f": {
       "motorId": "6919f2962d19df0002c3a09f",
@@ -4390,7 +4390,7 @@
       "caseInfo": null,
       "propInfo": "Super White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "616e62f1763045000425980d": {
       "motorId": "616e62f1763045000425980d",
@@ -4438,7 +4438,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000ee": {
       "motorId": "5f4294d200023100000000ee",
@@ -4462,7 +4462,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000ff": {
       "motorId": "5f4294d200023100000000ff",
@@ -4486,7 +4486,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001cc": {
       "motorId": "5f4294d200023100000001cc",
@@ -4506,11 +4506,11 @@
       "infoUrl": null,
       "totalWeightG": 914,
       "propWeightG": 576,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/1080",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000011f": {
       "motorId": "5f4294d2000231000000011f",
@@ -4534,7 +4534,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000e7": {
       "motorId": "5f4294d200023100000000e7",
@@ -4582,7 +4582,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000f1": {
       "motorId": "5f4294d200023100000000f1",
@@ -4630,7 +4630,7 @@
       "caseInfo": "RMS-54/852",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2020-11-07"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000126": {
       "motorId": "5f4294d20002310000000126",
@@ -4650,11 +4650,11 @@
       "infoUrl": null,
       "totalWeightG": 902,
       "propWeightG": 535.8,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/1080",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001d6": {
       "motorId": "5f4294d200023100000001d6",
@@ -4674,11 +4674,11 @@
       "infoUrl": null,
       "totalWeightG": 875,
       "propWeightG": 500,
-      "delays": "4,6,8,10",
+      "delays": "6,8,10,12,14",
       "caseInfo": "RMS-38/1080",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000044f": {
       "motorId": "5f4294d2000231000000044f",
@@ -4702,7 +4702,7 @@
       "caseInfo": null,
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000e4": {
       "motorId": "5f4294d200023100000000e4",
@@ -4726,7 +4726,7 @@
       "caseInfo": "RMS-54/1280",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "63bb65281d26f30004b4b07b": {
       "motorId": "63bb65281d26f30004b4b07b",
@@ -4750,7 +4750,7 @@
       "caseInfo": null,
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000024a": {
       "motorId": "5f4294d2000231000000024a",
@@ -4774,7 +4774,7 @@
       "caseInfo": "RMS-54/1280",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000124": {
       "motorId": "5f4294d20002310000000124",
@@ -4798,7 +4798,7 @@
       "caseInfo": "RMS-54/1280",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000030a": {
       "motorId": "5f4294d2000231000000030a",
@@ -4822,7 +4822,7 @@
       "caseInfo": "RMS-38/1320",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000000fb": {
       "motorId": "5f4294d200023100000000fb",
@@ -4894,7 +4894,7 @@
       "caseInfo": "RMS-54/1280",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000129": {
       "motorId": "5f4294d20002310000000129",
@@ -4918,7 +4918,7 @@
       "caseInfo": "RMS-54/1280",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000011a": {
       "motorId": "5f4294d2000231000000011a",
@@ -4942,7 +4942,7 @@
       "caseInfo": "RMS-54/1280",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000116": {
       "motorId": "5f4294d20002310000000116",
@@ -4990,7 +4990,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "627bbef01b11ab0004a4bb20": {
       "motorId": "627bbef01b11ab0004a4bb20",
@@ -5014,7 +5014,7 @@
       "caseInfo": "RMS-75/1280",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2022-05-11"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000450": {
       "motorId": "5f4294d20002310000000450",
@@ -5038,7 +5038,7 @@
       "caseInfo": null,
       "propInfo": "Classic",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001c6": {
       "motorId": "5f4294d200023100000001c6",
@@ -5062,7 +5062,7 @@
       "caseInfo": "RMS-75/1280",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f7d2b90606b5d00041d9ab1": {
       "motorId": "5f7d2b90606b5d00041d9ab1",
@@ -5086,7 +5086,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning/Warp 9",
       "sparky": false,
-      "updatedOn": "2020-10-07"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000453": {
       "motorId": "5f4294d20002310000000453",
@@ -5110,7 +5110,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000012d": {
       "motorId": "5f4294d2000231000000012d",
@@ -5134,7 +5134,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000040a": {
       "motorId": "5f4294d2000231000000040a",
@@ -5158,7 +5158,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "63bb643e1d26f30004b4b077": {
       "motorId": "63bb643e1d26f30004b4b077",
@@ -5182,7 +5182,7 @@
       "caseInfo": null,
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2023-01-09"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000166": {
       "motorId": "5f4294d20002310000000166",
@@ -5206,7 +5206,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2026-05-19"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001ee": {
       "motorId": "5f4294d200023100000001ee",
@@ -5230,7 +5230,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000158": {
       "motorId": "5f4294d20002310000000158",
@@ -5254,7 +5254,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000146": {
       "motorId": "5f4294d20002310000000146",
@@ -5278,7 +5278,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000389": {
       "motorId": "5f4294d20002310000000389",
@@ -5302,7 +5302,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Metalstorm",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000142": {
       "motorId": "5f4294d20002310000000142",
@@ -5350,7 +5350,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003c9": {
       "motorId": "5f4294d200023100000003c9",
@@ -5374,7 +5374,7 @@
       "caseInfo": "RMS-54/1706",
       "propInfo": "Propellant X",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000452": {
       "motorId": "5f4294d20002310000000452",
@@ -5398,7 +5398,7 @@
       "caseInfo": "RMS-54/2800",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000451": {
       "motorId": "5f4294d20002310000000451",
@@ -5422,7 +5422,7 @@
       "caseInfo": null,
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001e6": {
       "motorId": "5f4294d200023100000001e6",
@@ -5446,7 +5446,7 @@
       "caseInfo": "RMS-54/2560",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001ef": {
       "motorId": "5f4294d200023100000001ef",
@@ -5470,7 +5470,7 @@
       "caseInfo": "RMS-54/2560",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000167": {
       "motorId": "5f4294d20002310000000167",
@@ -5494,7 +5494,7 @@
       "caseInfo": "RMS-54/2560",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000382": {
       "motorId": "5f4294d20002310000000382",
@@ -5518,7 +5518,7 @@
       "caseInfo": "RMS-54/2560",
       "propInfo": "White Lightning/Warp 9",
       "sparky": false,
-      "updatedOn": "2020-11-12"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000015a": {
       "motorId": "5f4294d2000231000000015a",
@@ -5542,7 +5542,7 @@
       "caseInfo": "RMS-54/2560",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000383": {
       "motorId": "5f4294d20002310000000383",
@@ -5566,7 +5566,7 @@
       "caseInfo": "RMS-54/2560",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000469": {
       "motorId": "5f4294d20002310000000469",
@@ -5590,7 +5590,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning/Warp 9",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000132": {
       "motorId": "5f4294d20002310000000132",
@@ -5614,7 +5614,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000157": {
       "motorId": "5f4294d20002310000000157",
@@ -5638,7 +5638,7 @@
       "caseInfo": "RMS-98/2560",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000015d": {
       "motorId": "5f4294d2000231000000015d",
@@ -5662,7 +5662,7 @@
       "caseInfo": "RMS-75/2560",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000153": {
       "motorId": "5f4294d20002310000000153",
@@ -5686,7 +5686,7 @@
       "caseInfo": "RMS-98/2560",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000149": {
       "motorId": "5f4294d20002310000000149",
@@ -5710,7 +5710,7 @@
       "caseInfo": "RMS-75/2560",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000024e": {
       "motorId": "5f4294d2000231000000024e",
@@ -5734,7 +5734,7 @@
       "caseInfo": "RMS-54/2800",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "62f9c49d6ae9e200040442ab": {
       "motorId": "62f9c49d6ae9e200040442ab",
@@ -5758,7 +5758,7 @@
       "caseInfo": "RMS-75/2560",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2023-10-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000013e": {
       "motorId": "5f4294d2000231000000013e",
@@ -5782,7 +5782,7 @@
       "caseInfo": "RMS-98/2560",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000377": {
       "motorId": "5f4294d20002310000000377",
@@ -5806,7 +5806,7 @@
       "caseInfo": "RMS-75/2560",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000164": {
       "motorId": "5f4294d20002310000000164",
@@ -5854,7 +5854,7 @@
       "caseInfo": "RMS-98/2560",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000441": {
       "motorId": "5f4294d20002310000000441",
@@ -5878,7 +5878,7 @@
       "caseInfo": "RMS-54/2800",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2020-11-25"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000040b": {
       "motorId": "5f4294d2000231000000040b",
@@ -5902,7 +5902,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2025-08-10"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000024d": {
       "motorId": "5f4294d2000231000000024d",
@@ -5926,7 +5926,7 @@
       "caseInfo": "RMS-98/2560",
       "propInfo": "Warp 9",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "6623cea6f873440002ac69a1": {
       "motorId": "6623cea6f873440002ac69a1",
@@ -5974,7 +5974,7 @@
       "caseInfo": "RMS-75/3840",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000181": {
       "motorId": "5f4294d20002310000000181",
@@ -5998,7 +5998,7 @@
       "caseInfo": "RMS-75/3840",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000038e": {
       "motorId": "5f4294d2000231000000038e",
@@ -6022,7 +6022,7 @@
       "caseInfo": "RMS-75/3840",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003ce": {
       "motorId": "5f4294d200023100000003ce",
@@ -6046,7 +6046,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000046a": {
       "motorId": "5f4294d2000231000000046a",
@@ -6070,7 +6070,7 @@
       "caseInfo": "RMS-75/3840",
       "propInfo": "Super White Lightning",
       "sparky": false,
-      "updatedOn": "2019-12-12"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003c8": {
       "motorId": "5f4294d200023100000003c8",
@@ -6094,7 +6094,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000457": {
       "motorId": "5f4294d20002310000000457",
@@ -6118,7 +6118,7 @@
       "caseInfo": "DMS",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000258": {
       "motorId": "5f4294d20002310000000258",
@@ -6142,7 +6142,7 @@
       "caseInfo": "RMS-75/3840",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000002e4": {
       "motorId": "5f4294d200023100000002e4",
@@ -6166,7 +6166,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "60ac748b8dc4640004c24d85": {
       "motorId": "60ac748b8dc4640004c24d85",
@@ -6190,7 +6190,7 @@
       "caseInfo": "RMS-75/3840",
       "propInfo": "Propellant X",
       "sparky": false,
-      "updatedOn": "2021-05-25"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003fd": {
       "motorId": "5f4294d200023100000003fd",
@@ -6214,7 +6214,7 @@
       "caseInfo": "RMS-75/6400",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2020-08-13"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000192": {
       "motorId": "5f4294d20002310000000192",
@@ -6238,7 +6238,7 @@
       "caseInfo": "RMS-98/5120",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000195": {
       "motorId": "5f4294d20002310000000195",
@@ -6262,7 +6262,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000038d": {
       "motorId": "5f4294d2000231000000038d",
@@ -6286,7 +6286,7 @@
       "caseInfo": "RMS-98/5120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000185": {
       "motorId": "5f4294d20002310000000185",
@@ -6310,7 +6310,7 @@
       "caseInfo": "RMS-98/5120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000444": {
       "motorId": "5f4294d20002310000000444",
@@ -6334,7 +6334,7 @@
       "caseInfo": "RMS-98/5120",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003fc": {
       "motorId": "5f4294d200023100000003fc",
@@ -6358,7 +6358,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Metalstorm",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000018e": {
       "motorId": "5f4294d2000231000000018e",
@@ -6406,7 +6406,7 @@
       "caseInfo": "RMS-98/5120",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2021-10-27"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000024b": {
       "motorId": "5f4294d2000231000000024b",
@@ -6430,7 +6430,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000431": {
       "motorId": "5f4294d20002310000000431",
@@ -6454,7 +6454,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "63bb66061d26f30004b4b07e": {
       "motorId": "63bb66061d26f30004b4b07e",
@@ -6478,7 +6478,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Super White Lightning",
       "sparky": false,
-      "updatedOn": "2023-01-09"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000024c": {
       "motorId": "5f4294d2000231000000024c",
@@ -6502,7 +6502,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001a4": {
       "motorId": "5f4294d200023100000001a4",
@@ -6526,7 +6526,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000212": {
       "motorId": "5f4294d20002310000000212",
@@ -6574,7 +6574,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "Propellant X",
       "sparky": false,
-      "updatedOn": "2021-02-14"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003cd": {
       "motorId": "5f4294d200023100000003cd",
@@ -6598,7 +6598,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001aa": {
       "motorId": "5f4294d200023100000001aa",
@@ -6622,7 +6622,7 @@
       "caseInfo": "RMS-75/6400",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000030b": {
       "motorId": "5f4294d2000231000000030b",
@@ -6646,7 +6646,7 @@
       "caseInfo": "RMS-75/5120",
       "propInfo": "New Blue Thunder",
       "sparky": false,
-      "updatedOn": "2020-11-26"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001d7": {
       "motorId": "5f4294d200023100000001d7",
@@ -6670,7 +6670,7 @@
       "caseInfo": "RMS-75/6400",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-07-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000019a": {
       "motorId": "5f4294d2000231000000019a",
@@ -6718,7 +6718,7 @@
       "caseInfo": "RMS-75/6400",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2023-03-11"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003cc": {
       "motorId": "5f4294d200023100000003cc",
@@ -6766,7 +6766,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000445": {
       "motorId": "5f4294d20002310000000445",
@@ -6790,7 +6790,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2020-11-25"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000454": {
       "motorId": "5f4294d20002310000000454",
@@ -6814,7 +6814,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003f0": {
       "motorId": "5f4294d200023100000003f0",
@@ -6838,7 +6838,7 @@
       "caseInfo": "RMS-75/7680",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001cd": {
       "motorId": "5f4294d200023100000001cd",
@@ -6854,7 +6854,7 @@
       "maxThrustN": 4489.4,
       "totImpulseNs": 7658.6,
       "burnTimeS": 4.01,
-      "dataFiles": 4,
+      "dataFiles": 5,
       "infoUrl": null,
       "totalWeightG": 6032,
       "propWeightG": 4122,
@@ -6862,7 +6862,7 @@
       "caseInfo": "RMS-75/7680",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2024-01-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001b6": {
       "motorId": "5f4294d200023100000001b6",
@@ -6886,7 +6886,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001a8": {
       "motorId": "5f4294d200023100000001a8",
@@ -6910,7 +6910,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000213": {
       "motorId": "5f4294d20002310000000213",
@@ -6934,7 +6934,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "Mojave Green",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d20002310000000248": {
       "motorId": "5f4294d20002310000000248",
@@ -6958,7 +6958,7 @@
       "caseInfo": "RMS-98/10240",
       "propInfo": "Black Max",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000044d": {
       "motorId": "5f4294d2000231000000044d",
@@ -6982,7 +6982,7 @@
       "caseInfo": "RMS-98/10240",
       "propInfo": "Super Thunder",
       "sparky": false,
-      "updatedOn": "2022-05-11"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000030c": {
       "motorId": "5f4294d2000231000000030c",
@@ -7006,7 +7006,7 @@
       "caseInfo": "RMS-98/7680",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001b2": {
       "motorId": "5f4294d200023100000001b2",
@@ -7030,7 +7030,7 @@
       "caseInfo": "RMS-98/10240",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001d8": {
       "motorId": "5f4294d200023100000001d8",
@@ -7054,7 +7054,7 @@
       "caseInfo": "RMS-98/10240",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2022-07-23"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001b8": {
       "motorId": "5f4294d200023100000001b8",
@@ -7078,7 +7078,7 @@
       "caseInfo": "RMS-98/10240",
       "propInfo": "Blue Thunder",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "6919f5c92d19df0002c3a2c9": {
       "motorId": "6919f5c92d19df0002c3a2c9",
@@ -7126,7 +7126,7 @@
       "caseInfo": "RMS-98/10240",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2021-06-13"
+      "updatedOn": "2026-12-25"
     },
     "6623cf91f873440002ac6a28": {
       "motorId": "6623cf91f873440002ac6a28",
@@ -7150,7 +7150,7 @@
       "caseInfo": "RMS-75/10240",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2026-12-16"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000003fe": {
       "motorId": "5f4294d200023100000003fe",
@@ -7174,7 +7174,7 @@
       "caseInfo": "RMS-98/15360",
       "propInfo": "Dark Matter",
       "sparky": true,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001bf": {
       "motorId": "5f4294d200023100000001bf",
@@ -7198,7 +7198,7 @@
       "caseInfo": "RMS-98/15360",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "616e64637630450004259814": {
       "motorId": "616e64637630450004259814",
@@ -7222,7 +7222,7 @@
       "caseInfo": null,
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2021-10-19"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000030d": {
       "motorId": "5f4294d2000231000000030d",
@@ -7246,7 +7246,7 @@
       "caseInfo": "RMS-98/15360",
       "propInfo": "Redline",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d2000231000000027e": {
       "motorId": "5f4294d2000231000000027e",
@@ -7270,7 +7270,7 @@
       "caseInfo": "RMS-98/15360",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2019-04-17"
+      "updatedOn": "2026-12-25"
     },
     "645072a02cdedd00028df82d": {
       "motorId": "645072a02cdedd00028df82d",
@@ -7294,7 +7294,7 @@
       "caseInfo": "RMS-98/20480",
       "propInfo": "White Lightning",
       "sparky": false,
-      "updatedOn": "2023-05-02"
+      "updatedOn": "2026-12-25"
     },
     "5f4294d200023100000001c2": {
       "motorId": "5f4294d200023100000001c2",
@@ -7342,7 +7342,7 @@
       "caseInfo": null,
       "propInfo": "Propellant X",
       "sparky": false,
-      "updatedOn": "2023-01-11"
+      "updatedOn": "2026-12-25"
     },
     "656e92d97f1a4b00027f1588": {
       "motorId": "656e92d97f1a4b00027f1588",

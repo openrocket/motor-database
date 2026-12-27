@@ -2,59 +2,123 @@
   "manufacturers": [
     {
       "name": "AeroTech",
-      "abbrev": "AeroTech"
+      "abbrev": "AeroTech",
+      "aliases": [
+        "AT",
+        "A",
+        "AEROT",
+        "ISP",
+        "AeroTech/Apogee"
+      ]
     },
     {
       "name": "Alpha Hybrids",
-      "abbrev": "Alpha"
+      "abbrev": "Alpha",
+      "aliases": [
+        "AH"
+      ]
     },
     {
       "name": "Animal Motor Works",
-      "abbrev": "AMW"
+      "abbrev": "AMW",
+      "aliases": [
+        "Animal",
+        "AW"
+      ]
     },
     {
       "name": "Apogee Components",
-      "abbrev": "Apogee"
+      "abbrev": "Apogee",
+      "aliases": [
+        "AP",
+        "P"
+      ]
     },
     {
       "name": "Cesaroni Technology",
-      "abbrev": "Cesaroni"
+      "abbrev": "Cesaroni",
+      "aliases": [
+        "Cesaroni Technology",
+        "CES",
+        "CTI",
+        "CS",
+        "CSR",
+        "pro38"
+      ]
     },
     {
       "name": "Contrail Rockets",
-      "abbrev": "Contrail"
+      "abbrev": "Contrail",
+      "aliases": [
+        "Contrail Rockets",
+        "CR"
+      ]
     },
     {
       "name": "Ellis Mountain",
-      "abbrev": "Ellis"
+      "abbrev": "Ellis",
+      "aliases": [
+        "Ellis Mountain",
+        "Ellis Mtn.",
+        "EM"
+      ]
     },
     {
       "name": "Estes Industries",
-      "abbrev": "Estes"
+      "abbrev": "Estes",
+      "aliases": [
+        "ES",
+        "E"
+      ]
     },
     {
       "name": "Gorilla Rocket Motors",
-      "abbrev": "Gorilla"
+      "abbrev": "Gorilla",
+      "aliases": [
+        "GR",
+        "Gorilla Motors"
+      ]
     },
     {
       "name": "Hypertek",
-      "abbrev": "Hypertek"
+      "abbrev": "Hypertek",
+      "aliases": [
+        "HT",
+        "H"
+      ]
     },
     {
       "name": "Jambol Jet",
-      "abbrev": "Jambol"
+      "abbrev": "Jambol",
+      "aliases": [
+        "JJ",
+        "J"
+      ]
     },
     {
       "name": "Kosdon by AeroTech",
-      "abbrev": "KBA"
+      "abbrev": "KBA",
+      "aliases": [
+        "Kosdon/AT",
+        "KbyAT",
+        "K/AT"
+      ]
     },
     {
       "name": "Kosdon TRM",
-      "abbrev": "Kosdon"
+      "abbrev": "Kosdon",
+      "aliases": [
+        "K",
+        "TRM",
+        "KOS-TRM"
+      ]
     },
     {
       "name": "Loki Research",
-      "abbrev": "Loki"
+      "abbrev": "Loki",
+      "aliases": [
+        "LR"
+      ]
     },
     {
       "name": "Piotr Tendera Rocket Motors",
@@ -62,19 +126,35 @@
     },
     {
       "name": "Propulsion Polymers",
-      "abbrev": "PP"
+      "abbrev": "PP",
+      "aliases": [
+        "Propulsion"
+      ]
     },
     {
       "name": "Public Missiles, Ltd.",
-      "abbrev": "PML"
+      "abbrev": "PML",
+      "aliases": [
+        "Public Missiles",
+        "Public Missiles Ltd"
+      ]
     },
     {
       "name": "Quest Aerospace",
-      "abbrev": "Quest"
+      "abbrev": "Quest",
+      "aliases": [
+        "QU",
+        "Q"
+      ]
     },
     {
       "name": "R.A.T.T. Works",
-      "abbrev": "RATT"
+      "abbrev": "RATT",
+      "aliases": [
+        "RATT Works",
+        "RT",
+        "RTW"
+      ]
     },
     {
       "name": "Raketenmodellbau Klima",
@@ -82,31 +162,58 @@
     },
     {
       "name": "Roadrunner Rocketry",
-      "abbrev": "Roadrunner"
+      "abbrev": "Roadrunner",
+      "aliases": [
+        "RR",
+        "Road Runner Rocketry",
+        "Road Runner"
+      ]
     },
     {
       "name": "Rocketvision Flight-Star",
-      "abbrev": "RV"
+      "abbrev": "RV",
+      "aliases": [
+        "Rocketvision",
+        "Rocketvision FlightStar"
+      ]
     },
     {
       "name": "Sky Ripper Systems",
-      "abbrev": "SkyR"
+      "abbrev": "SkyR",
+      "aliases": [
+        "Sky Ripper",
+        "SR",
+        "SRS"
+      ]
     },
     {
       "name": "Southern Cross Rocketry",
-      "abbrev": "SCR"
+      "abbrev": "SCR",
+      "aliases": [
+        "Southern Cross"
+      ]
     },
     {
       "name": "Ultra Energy Link",
-      "abbrev": "Ultra"
+      "abbrev": "Ultra",
+      "aliases": [
+        "U"
+      ]
     },
     {
       "name": "West Coast Hybrids",
-      "abbrev": "WCH"
+      "abbrev": "WCH",
+      "aliases": [
+        "West Coast",
+        "WCR"
+      ]
     },
     {
       "name": "ZEVETA Bojkovice, a.s.",
-      "abbrev": "ZEVETA"
+      "abbrev": "ZEVETA",
+      "aliases": [
+        "ZB"
+      ]
     }
   ]
 }
